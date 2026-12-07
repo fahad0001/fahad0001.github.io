@@ -1,6 +1,6 @@
 # fahad0001.github.io
 
-Personal site of Hafiz Fahad Siddique (Fahad Mir): frontend and AI engineer in the Netherlands.
+Personal site of Hafiz Fahad Siddique (Fahad Mir): senior full-stack and AI engineer in the Netherlands.
 
 Live: https://fahad0001.github.io/
 
@@ -10,7 +10,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step and no framework
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole page: hero, AI SDLC pipeline, work, experience, skills, contact |
+| `index.html` | The whole page: hero, AI SDLC pipeline, focus areas, work (incl. Opair), experience, skills, contact |
 | `404.html` | Page for old or wrong links |
 | `assets/styles.css` | All styles, light and dark theme |
 | `assets/main.js` | Theme toggle, mobile menu, pipeline animation, removes the old service worker |
@@ -34,6 +34,8 @@ Then open http://localhost:8000.
 Commit and push to `master`. GitHub Pages publishes the root of the branch.
 
 ## Use the custom domain fahadmir.com
+
+Important for email: the domain's MX record points to `fahadmir.com` itself, so mail for hi@fahadmir.com goes to the current web host. If you point `fahadmir.com` to GitHub Pages without changing that, email stops working. First ask your hosting provider for the mail server's own host name (often `mail.fahadmir.com`), set the MX record to it, and check that mail still arrives. Then do the steps below.
 
 1. Optional but recommended: verify `fahadmir.com` for GitHub Pages in your GitHub account settings first, to protect against domain takeover.
 2. In the repository on GitHub: Settings > Pages > Custom domain, enter `fahadmir.com` and save. GitHub adds a `CNAME` file.
