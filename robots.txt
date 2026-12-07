@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://fahadmir.com/sitemap.xml
-Host: https://fahadmir.com
+Sitemap: https://fahad0001.github.io/sitemap.xml
