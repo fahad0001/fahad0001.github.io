@@ -300,14 +300,38 @@
           </li>
 
           <li class="work-item">
+            <h3 class="work-head"><button class="work-toggle" aria-expanded="false" aria-controls="w-oss" id="wt-oss"><span class="work-title">More open source</span><span class="work-meta">React Native and Node-RED</span><span class="work-icon" aria-hidden="true"></span></button></h3>
+            <div class="work-panel" id="w-oss" role="region" aria-labelledby="wt-oss"><div class="work-panel-inner">
+              <ul class="oss-list">
+                <li>
+                  <p class="oss-name"><a class="text-link" href="https://www.npmjs.com/package/@fahad0001/react-native-chart-kit" target="_blank" rel="noopener">@fahad0001/react-native-chart-kit</a></p>
+                  <p>My modified version of react-native-chart-kit, a charting library for React Native apps.</p>
+                  <p class="oss-meta">npm, since 2020</p>
+                </li>
+                <li>
+                  <p class="oss-name"><a class="text-link" href="https://www.npmjs.com/package/@fahad0001/react-native-phone-input" target="_blank" rel="noopener">@fahad0001/react-native-phone-input</a></p>
+                  <p>My modified version of react-native-phone-input, a phone number input for React Native.</p>
+                  <p class="oss-meta">npm, since 2020</p>
+                </li>
+                <li>
+                  <p class="oss-name">node-red-contrib-nats-tool</p>
+                  <p>Node-RED nodes for working with NATS messaging.</p>
+                  <p class="oss-meta">Offline while I update it</p>
+                </li>
+              </ul>
+            </div></div>
+          </li>
+
+          <li class="work-item">
             <h3 class="work-head"><button class="work-toggle" aria-expanded="false" aria-controls="w-dash" id="wt-dash"><span class="work-title">Analytics dashboards</span><span class="work-meta">ASML, through Luxoft, since 2022</span><span class="work-icon" aria-hidden="true"></span></button></h3>
             <div class="work-panel" id="w-dash" role="region" aria-labelledby="wt-dash"><div class="work-panel-inner">
               <div class="work-body">
                 <div class="work-text">
-                  <p>Full-stack feature work on analytics dashboards used by ASML engineers: a React and TypeScript front end, and a Java Spring Boot back end built with Clean Architecture. We work in SAFe teams and describe behaviour with Example Mapping and Cucumber tests.</p>
+                  <p>Full-stack feature work on analytics dashboards used by ASML engineers, across several versions of the product as it evolved. Across those versions the front end has used React and TypeScript with Redux, RTK Query, TanStack Query, Zustand and Mantine. The back end is Java Spring Boot, built with Clean Architecture.</p>
+                  <p>We work in SAFe teams and describe behaviour with Example Mapping and Cucumber tests.</p>
                 </div>
                 <ul class="stack-list" aria-label="Stack">
-                  <li>React</li><li>TypeScript</li><li>Redux</li><li>Java</li><li>Spring Boot</li><li>Clean Architecture</li><li>Cucumber</li><li>GitHub Copilot</li>
+                  <li>React</li><li>TypeScript</li><li>Redux</li><li>RTK Query</li><li>TanStack Query</li><li>Zustand</li><li>Mantine</li><li>Java</li><li>Spring Boot</li><li>Clean Architecture</li><li>Cucumber</li><li>GitHub Copilot</li>
                 </ul>
               </div>
             </div></div>
@@ -343,9 +367,9 @@
         <h2 id="career-title" class="section-title">Career</h2>
         <p class="section-lede">Eleven roles since 2013, from application developer to team lead and senior engineer.</p>
         <div class="career-chart">
-          <div class="career-axis" aria-hidden="true">
+          <div class="career-row career-axis-row" aria-hidden="true"><span class="career-pad"></span><div class="career-axis">
             <span style="--x:0%">2013</span><span style="--x:14.29%">2015</span><span style="--x:28.57%">2017</span><span style="--x:42.86%">2019</span><span style="--x:57.14%">2021</span><span style="--x:71.43%">2023</span><span style="--x:85.71%">2025</span>
-          </div>
+          <span style="--x:100%" class="axis-end">2027</span></div><span class="career-pad"></span></div>
           <ol class="career-rows">
             <li class="career-row is-current"><p class="career-label"><strong>Luxoft, at ASML</strong> <span>Senior Software Developer</span></p><div class="career-track"><span class="career-bar" style="--s:66.07%;--w:33.57%"></span></div><p class="career-dates">Apr 2022 – now</p></li>
             <li class="career-row"><p class="career-label"><strong>Infocabs</strong> <span>Senior Software Engineer</span></p><div class="career-track"><span class="career-bar" style="--s:57.14%;--w:6.55%"></span></div><p class="career-dates">Jan – Dec 2021</p></li>
@@ -361,7 +385,7 @@
           </ol>
         </div>
         <div class="career-notes">
-          <div><h3>Luxoft, at ASML</h3><p>Analytics dashboards across front end and back end, the team's AI SDLC framework, and an AI proof of concept for the next dashboard version.</p></div>
+          <div><h3>Luxoft, at ASML</h3><p>Analytics dashboards across front end and back end through several product versions, the team's AI SDLC framework, and an AI proof of concept for the next dashboard version.</p></div>
           <div><h3>Infocabs</h3><p>Led the frontend team of a taxi booking and dispatch platform, and built its booking, payment and notification services.</p></div>
           <div><h3>Board of Investment</h3><p>Managed the investment promotion website and led two information systems as product manager, in the Prime Minister's Office.</p></div>
           <div><h3>LinknBit Solutions</h3><p>Led the development team and worked directly with clients on web and mobile apps.</p></div>
@@ -375,7 +399,7 @@
         <p class="section-lede">What I have used in real projects, layer by layer.</p>
         <dl class="layers">
           <div id="stack-ai"><dt>AI</dt><dd>AI agents and multi-agent workflows, prompt engineering, agent memory and context design, RAG and GraphRAG design, MCP servers, AI governance, multi-provider routing, GitHub Copilot, Claude, Gemini, Google AI Studio, Vertex AI, v0.dev, Lovable, n8n</dd></div>
-          <div id="stack-interface"><dt>Interface</dt><dd>React, TypeScript, JavaScript, TanStack Query, Zustand, Redux Toolkit, RTK Query, Redux Saga, MobX, Web Components, micro-frontends, design systems, Angular, Vue.js, React Native, Android, WPF, D3.js, Highcharts, Tailwind CSS, Ant Design, Material UI</dd></div>
+          <div id="stack-interface"><dt>Interface</dt><dd>React, TypeScript, JavaScript, TanStack Query, Zustand, Redux Toolkit, RTK Query, Redux Saga, MobX, Mantine, Web Components, micro-frontends, design systems, Angular, Vue.js, React Native, Android, WPF, D3.js, Highcharts, Tailwind CSS, Ant Design, Material UI</dd></div>
           <div id="stack-services"><dt>Services</dt><dd>Java, Spring Boot, Hibernate, QueryDSL, .NET (C#, ASP.NET Core, Web API), Node.js, Express.js, Go, Python (Flask), Ruby on Rails, PHP (Laravel), Firebase, headless WordPress, Clean Architecture, REST APIs, microservices</dd></div>
           <div id="stack-data"><dt>Data</dt><dd>Microsoft SQL Server, MongoDB, DynamoDB, Firestore, SQLite, Redis, Elasticsearch, Apache Kafka, NATS, Node-RED, Rx.NET</dd></div>
           <div id="stack-cloud"><dt>Cloud</dt><dd>AWS (Lambda, SQS, SES, Cognito, Amplify, CloudFormation), Microsoft Azure, Google Cloud, DigitalOcean, Docker, Kubernetes, Nginx, Prometheus, Grafana, GitHub Actions, Bitbucket, Bamboo, SonarQube</dd></div>
