@@ -128,6 +128,62 @@
     if (replay) replay.addEventListener('click', play);
   }
 
+  // ---- Hero: one orchestrated load (headline rises, stack builds from the base up) ----
+  var hero = document.querySelector('.hero');
+  if (hero) {
+    var start = function () {
+      requestAnimationFrame(function () {
+        hero.classList.add('is-loaded');
+        // After the intro, remove the stagger so hover feels instant.
+        setTimeout(function () { hero.classList.add('is-settled'); }, reduceMotion ? 0 : 2200);
+      });
+    };
+    if (reduceMotion || !document.fonts || !document.fonts.ready) { start(); }
+    else {
+      var done = false;
+      var go = function () { if (!done) { done = true; start(); } };
+      document.fonts.ready.then(go);
+      setTimeout(go, 700); // never wait long for fonts
+    }
+  }
+
+  // ---- Stack visual: plates and labels light up together ----
+  var plates = {}, labels = {};
+  Array.prototype.forEach.call(document.querySelectorAll('.plate[data-layer]'), function (p) { plates[p.getAttribute('data-layer')] = p; });
+  Array.prototype.forEach.call(document.querySelectorAll('.stack-labels a[data-layer]'), function (a) { labels[a.getAttribute('data-layer')] = a; });
+  function hot(key, on) {
+    if (plates[key]) plates[key].classList.toggle('is-hot', on);
+    if (labels[key]) labels[key].classList.toggle('is-hot', on);
+  }
+  Object.keys(labels).forEach(function (key) {
+    var a = labels[key];
+    ['mouseenter', 'focus'].forEach(function (ev) { a.addEventListener(ev, function () { hot(key, true); }); });
+    ['mouseleave', 'blur'].forEach(function (ev) { a.addEventListener(ev, function () { hot(key, false); }); });
+  });
+  Object.keys(plates).forEach(function (key) {
+    var p = plates[key];
+    p.style.cursor = 'pointer';
+    p.addEventListener('mouseenter', function () { hot(key, true); });
+    p.addEventListener('mouseleave', function () { hot(key, false); });
+    p.addEventListener('click', function () { if (labels[key]) labels[key].click(); });
+  });
+
+  // ---- Selected work: rows open and close ----
+  var toggles = Array.prototype.slice.call(document.querySelectorAll('.work-toggle'));
+  function setOpen(btn, open) {
+    var item = btn.closest('.work-item');
+    var panel = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', String(open));
+    item.classList.toggle('is-open', open);
+    if (panel) { if (open) panel.removeAttribute('inert'); else panel.setAttribute('inert', ''); }
+  }
+  toggles.forEach(function (btn) {
+    setOpen(btn, btn.getAttribute('aria-expanded') === 'true');
+    btn.addEventListener('click', function () {
+      setOpen(btn, btn.getAttribute('aria-expanded') !== 'true');
+    });
+  });
+
   // ---- Footer year ----
   var year = document.querySelector('.year');
   if (year) year.textContent = String(new Date().getFullYear());

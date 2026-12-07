@@ -10,10 +10,10 @@ Plain HTML, CSS and a little JavaScript. There is no build step and no framework
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole page: hero, AI SDLC pipeline, focus areas, work (incl. Opair), experience, skills, contact |
+| `index.html` | The whole page: hero with the layer stack, about, selected work (open one by one), career chart, stack, contact |
 | `404.html` | Page for old or wrong links |
 | `assets/styles.css` | All styles, light and dark theme |
-| `assets/main.js` | Theme toggle, mobile menu, pipeline animation, removes the old service worker |
+| `assets/main.js` | Load animation, stack hover, work rows, pipeline animation, theme toggle, mobile menu, removes the old service worker |
 | `assets/fonts/` | IBM Plex Sans, Sans Condensed and Mono (SIL Open Font License), self-hosted |
 | `assets/og-image.png` | Preview image for LinkedIn and other link previews |
 | `resume.pdf` | CV download (no home address) |
